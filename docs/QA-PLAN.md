@@ -97,3 +97,5 @@ Run with the **SR2E system** active and Foundry **V13**. Close Foundry before
 - [ ] Each line sounds right for its character and says what its label says
       (`npm run audio -- --verify` checks the words).
 
+## Foundry v14
+- [x] On 14.369 every pack opens with no invalid entry (2026-12-19). Repeat on each new v14 build the table moves to.

@@ -1,6 +1,6 @@
 # Shadowrun 2E: Double Exposure
 
-A Foundry VTT V13 module bringing *Double Exposure* (FASA 7319) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The adventure, ready to import: the scenes and maps, the cast as SR2E actors, and the GM journals, bundled as one Adventure.
+A Foundry VTT module bringing *Double Exposure* (FASA 7319) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The adventure, ready to import: the scenes and maps, the cast as SR2E actors, and the GM journals, bundled as one Adventure.
 
 ## Contents
 
@@ -18,7 +18,7 @@ A Foundry VTT V13 module bringing *Double Exposure* (FASA 7319) to the [Shadowru
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.9.0 or later
 
 ## Installation
